@@ -53,6 +53,9 @@ npm install
 
 **4. Run the development server:**
 
+
+**5. Pull Request Test:**
+
 ```bash 
 npm run dev
 ```
